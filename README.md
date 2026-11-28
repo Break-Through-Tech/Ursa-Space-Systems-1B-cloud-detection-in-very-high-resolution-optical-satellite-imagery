@@ -39,7 +39,6 @@ Break Through Tech AI Studio, Fall 2026 · Host: Ursa Space Systems · Team 1B
 3. Install dependencies:
    ```bash
    pip install -r requirements.txt
-   pip install pandas omnicloudmask  # not yet in requirements.txt (to fix)
    ```
    For SAM only: `pip install segment-anything`, download a SAM checkpoint, and set `SAM_CHECKPOINT` and `SAM_MODEL_TYPE` (see `docs/06_sam_zero_shot.md`).
 4. Data: no download needed. Images and masks stream from the public Maxar Open Data catalog. The scene list is in `data/labeled_scenes.csv`, built by `scripts/scene_finder.py`.
