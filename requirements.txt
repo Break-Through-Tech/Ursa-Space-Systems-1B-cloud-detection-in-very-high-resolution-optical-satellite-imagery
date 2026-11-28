@@ -4,3 +4,5 @@ pystac-client
 pystac
 matplotlib
 numpy
+pandas
+omnicloudmask
