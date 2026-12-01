@@ -5,6 +5,7 @@ pystac
 matplotlib
 numpy
 pandas
+omnicloudmask
 scipy
 
 # Pretrained-model extras (OMCM, SAM) — install separately; heavy / GPU-oriented.
