@@ -178,12 +178,17 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 ## 📄 **References**
 
 **Methods we built or used**
-- He, K., Sun, J., & Tang, X. (2009). Single image haze removal using dark channel prior. *Proceedings of the IEEE Conference on Computer Vision and Pattern Recognition (CVPR)*, 1956–1963. https://doi.org/10.1109/CVPR.2009.5206515
-- Zhang, Y., Guindon, B., & Cihlar, J. (2002). An image transform to characterize and compensate for spatial variations in thin cloud contamination of Landsat images. *Remote Sensing of Environment*, 82(2–3), 173–187. https://doi.org/10.1016/S0034-4257(02)00034-2
-- Zhang, Q., & Xiao, C. (2014). Cloud detection of RGB color aerial photographs by progressive refinement scheme. *IEEE Transactions on Geoscience and Remote Sensing*, 52(11), 7264–7275. https://doi.org/10.1109/TGRS.2014.2310240
-- Kirillov, A., Mintun, E., Ravi, N., Mao, H., Rolland, C., Gustafson, L., Xiao, T., Whitehead, S., Berg, A. C., Lo, W.-Y., Dollár, P., & Girshick, R. (2023). Segment Anything. *Proceedings of the IEEE/CVF International Conference on Computer Vision (ICCV)*, 4015–4026.
-- Ren, S., Luzi, F., Lahrichi, S., Kassaw, K., Collins, L. M., Bradbury, K., & Malof, J. M. (2024). Segment anything, from space? *Proceedings of the IEEE/CVF Winter Conference on Applications of Computer Vision (WACV)*, 8340–8350. https://doi.org/10.1109/WACV57701.2024.00817
-- Wright, N., Duncan, J. M. A., Callow, J. N., Thompson, S. E., & George, R. J. (2025). Training sensor-agnostic deep learning models for remote sensing: Achieving state-of-the-art cloud and cloud shadow identification with OmniCloudMask. *Remote Sensing of Environment*, 322, 114694. https://doi.org/10.1016/j.rse.2025.114694
+- He, Kaiming, et al. "Single Image Haze Removal Using Dark Channel Prior." 2009 IEEE Conference on Computer Vision and Pattern Recognition, IEEE, 2009, pp. 1956-63, https://doi.org/10.1109/CVPR.2009.5206515.
+- Kirillov, Alexander, et al. "Segment Anything." 2023 IEEE/CVF International Conference on Computer Vision (ICCV), IEEE, 2023, pp. 3992-4003, https://doi.org/10.1109/ICCV51070.2023.00371.
+- marxt. dehaze-qgis-plugin: Qgis Plugin Using HOT for Haze Removal of Satellite Imagery. GitHub, 5 May 2015, github.com/marxt/dehaze-qgis-plugin. Accessed 1 Dec. 2026.
+- Pan, Heng. Cloud Removal for Remote Sensing Imagery via Spatial Attention Generative Adversarial Network. arXiv, 14 Nov. 2020, https://doi.org/10.48550/arXiv.2009.13015.
+- Ren, Simiao, et al. "Segment Anything, from Space?" 2024 IEEE/CVF Winter Conference on Applications of Computer Vision (WACV), IEEE, 2024, pp. 8340-50, https://doi.org/10.1109/WACV57701.2024.00817.
+- Sun, Lixin, et al. "Haze Removal Based on a Fully Automated and Improved Haze Optimized Transformation for Landsat Imagery over Land." Remote Sensing, vol. 9, no. 10, 2017, p. 972, https://doi.org/10.3390/rs9100972.
+- Wright, Nicholas, et al. "Training Sensor-Agnostic Deep Learning Models for Remote Sensing: Achieving State-of-the-Art Cloud and Cloud Shadow Identification with OmniCloudMask." Remote Sensing of Environment, vol. 322, 2025, p. 114694, https://doi.org/10.1016/j.rse.2025.114694.
+- Zhang, Qing, and Chunxia Xiao. "Cloud Detection of RGB Color Aerial Photographs by Progressive Refinement Scheme." IEEE Transactions on Geoscience and Remote Sensing, vol. 52, no. 11, 2014, pp. 7264-75, https://doi.org/10.1109/TGRS.2014.2310240.
+- Zhang, Y., et al. "An Image Transform to Characterize and Compensate for Spatial Variations in Thin Cloud Contamination of Landsat Images." Remote Sensing of Environment, vol. 82, nos. 2-3, 2002, pp. 173-87, https://doi.org/10.1016/S0034-4257(02)00034-2.
+
+
 
 **Background**
 - Mahajan, S., & Fataniya, B. (2020). Cloud detection methodologies: Variants and development—a review. *Complex & Intelligent Systems*, 6(2), 251–261. https://doi.org/10.1007/s40747-019-00128-0
@@ -195,8 +200,8 @@ This project is licensed under the MIT License. See [LICENSE](LICENSE).
 
 ---
 
-## 🙏 **Acknowledgements**
+## **Acknowledgements**
 - **Pradumna Gautam**, our AI Studio Coach, for keeping the project moving, answering our technical questions, and helping with logistics and company questions.
 - **Nicholas**, our Challenge Advisor and an engineer at Ursa Space Systems, for guiding our work and keeping us on track as we presented our findings.
-- **Johan**, our mentor, for advice on professional development and the job market.
+- **Johan and Sarah**, our mentor, for advice on professional development and the job market.
 - **Ursa Space Systems** for hosting this project, and **Break Through Tech AI Studio** for the program.
